@@ -10,9 +10,9 @@ DNS-DATA 是通过 **Model Context Protocol（MCP）** 提供的远程设备连�
 
 **MCP 连接地址：** `https://mcp.dns-data.com/mcp`  
 **协议：** Streamable HTTP · **认证：** OAuth 2.0  
-**设备启动器：** `@dns-data/remote@latest`（当前正式版 `0.2.4`）
+**设备启动器：** `@dns-data/remote@latest`（当前正式版 `0.2.7`）
 
-**正式版更新说明（2026-11-03）：** 运行 `npx -y @dns-data/remote@latest` 即使用 `0.2.4` 正式版。更新启动器不会自动解绑原有设备；内部 Runtime 标识 `dnsdata-native-0.2.1` 与 npm 启动器版本独立。
+**npm 正式版更新（2026-12-02）：** 运行 `npx -y @dns-data/remote@latest` 即使用 `0.2.7` 正式版；Windows/macOS 正常启动时可创建或更新桌面启动方式。更新启动器不会自动解绑原有设备；内部 Runtime 标识 `dnsdata-native-0.2.1` 与 npm 启动器版本独立。
 
 **MCP 目录收录说明：** DNS-DATA 是采用 **Streamable HTTP**、使用 **OAuth 2.0** 授权的托管远程 MCP 服务。本公开仓库仅提供接入文档及元数据，正式服务端源码不公开。`npx` 启动器只负责连接用户完成绑定的电脑，**并非 AI 客户端应填写的 MCP 服务地址**。**第三方目录检测注意：** 设备启动器仅支持 Windows x64 与 macOS Apple Silicon；使用 Linux 环境执行 `npx -y @dns-data/remote@latest` 会返回“不支持的平台”，不能据此判断远程 MCP 服务故障。请使用 Streamable HTTP MCP 端点及 OAuth 流程检查服务可用性。审核与接入可参考[中文教程](docs/SETUP.zh-CN.md)、[安全说明](SECURITY.md)和[官方网站](https://dns-data.com/)。
 
@@ -20,15 +20,17 @@ DNS-DATA 是通过 **Model Context Protocol（MCP）** 提供的远程设备连�
 > **免费套餐每月额度：** 支持 **1 台设备，每月 10,000 次 DNS-DATA MCP 工具调用**，**次月自动恢复额度**（UTC 每月 1 日 00:00，北京时间 08:00）。[查看接入教程 →](docs/SETUP.zh-CN.md)
 
 ## 产品与下载
-**互相链接：** [Windows 用户端 v0.1.27](windows-client/README.zh-CN.md) ⇄ [MCP/npm 启动器 0.2.4](docs/SETUP.zh-CN.md) · [npm 发布](https://www.npmjs.com/package/@dns-data/remote) · [原有 GitHub v0.2.1 Release](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) · [总发布页面](RELEASES.zh-CN.md)。
+**互相链接：** [Windows 用户端 v0.1.85](windows-client/README.zh-CN.md) ⇄ [MCP/npm 启动器 0.2.7](docs/SETUP.zh-CN.md) · [npm 发布](https://www.npmjs.com/package/@dns-data/remote) · [原有 GitHub v0.2.1 Release](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) · [总发布页面](RELEASES.zh-CN.md)。
 
 
 **DNS-DATA Windows 用户端**已独立列出，拥有自己的使用说明、版本更新记录和下载入口，不与远程 MCP 服务端或 npm 启动器混用版本号。
 
 | 产品 | 版本 | 下载与说明 |
 | --- | --- | --- |
-| **[Windows 用户端](windows-client/README.zh-CN.md)**（Windows 10/11 x64） | **v0.1.27** | [官网下载页](https://dns-data.com/zh/download/) · [最新正式版 EXE](https://dns-data.com/console/api/v1/desktop-releases/download/active) |
-| 远程 MCP / npm 设备启动器 | `@dns-data/remote` **0.2.4** | [npm 页面](https://www.npmjs.com/package/@dns-data/remote) · [MCP 接入指南](docs/SETUP.zh-CN.md) |
+| **[Windows 用户端](windows-client/README.zh-CN.md)**（Windows 10/11 x64） | **v0.1.85** | [官网下载页](https://dns-data.com/zh/download/) · [最新正式版 EXE](https://dns-data.com/console/api/v1/desktop-releases/download/active) |
+| 远程 MCP / npm 设备启动器 | `@dns-data/remote` **0.2.7** | [npm 页面](https://www.npmjs.com/package/@dns-data/remote) · [MCP 接入指南](docs/SETUP.zh-CN.md) |
+
+**Windows MCP Services：** Windows 图形端集成了本机软件 MCP 管理窗口，可扫描并连接 ComfyUI、Blender、DaVinci Resolve、OBS、Office 等软件的相应 MCP 集成，提供 **Scan、Quick connect、Registry search** 和启用/停用管理。详见[附真实截图的 Windows 使用说明](windows-client/README.zh-CN.md#mcp-services自动发现和管理-windows-本机软件的-mcp-连接)。工具发现数量不等于逐项执行验证通过。
 
 **[查看 DNS-DATA 总发布页面](RELEASES.zh-CN.md)** · [GitHub Releases](https://github.com/DNSDATA/dns-data-mcp/releases)。Windows 安装包由 DNS-DATA 官网分发，非本仓库的文档附件。
 

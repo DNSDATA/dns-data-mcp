@@ -11,9 +11,9 @@ DNS-DATA is a hosted **remote Model Context Protocol (MCP)** service. Connect a 
 
 **Remote MCP URL:** `https://mcp.dns-data.com/mcp`  
 **Transport:** Streamable HTTP · **Sign-in:** OAuth 2.0  
-**Device launcher:** `@dns-data/remote@latest` (current stable release: `0.2.4`)
+**Device launcher:** `@dns-data/remote@latest` (current stable release: `0.2.7`)
 
-**Stable release update (2026-11-03):** Run `npx -y @dns-data/remote@latest` to use version `0.2.4`. Existing device pairings are preserved when updating the launcher. The internal Runtime identifier `dnsdata-native-0.2.1` is independent of the npm launcher version.
+**Latest npm launcher (2026-12-02):** Run `npx -y @dns-data/remote@latest` to use version `0.2.7`. The supported Windows/macOS launchers can create or update a desktop shortcut during a normal start. Existing device pairings are preserved. The internal Runtime identifier `dnsdata-native-0.2.1` is independent of the npm launcher version.
 
 **Directory / integration note:** DNS-DATA is a **hosted Streamable HTTP MCP service** with **OAuth 2.0**. This public repository provides integration documentation and metadata; the hosted backend is proprietary. The `npx` launcher connects a user's explicitly paired computer to DNS-DATA—it is **not** the MCP URL entered in an AI client. **Directory verification:** The device launcher only supports Windows x64 and macOS Apple Silicon; attempting `npx -y @dns-data/remote@latest` on a Linux-based directory checker will return an unsupported-platform error. Verify this hosted service via its Streamable HTTP MCP endpoint and OAuth flow instead of treating a Linux launcher failure as MCP downtime. Review [setup](docs/SETUP.md), [security](SECURITY.md), and the [official website](https://dns-data.com/) for configuration and access requirements.
 
@@ -21,15 +21,17 @@ DNS-DATA is a hosted **remote Model Context Protocol (MCP)** service. Connect a 
 > **Free monthly allowance:** 1 registered computer and **10,000 DNS-DATA MCP tool calls each month**. The allowance automatically resets for the next month (00:00 UTC on the 1st). [Set up DNS-DATA →](docs/SETUP.md)
 
 ## Product downloads
-**Related releases:** [Windows desktop v0.1.27](windows-client/README.md) ⇄ [MCP/npm launcher 0.2.4](docs/SETUP.md) · [npm package](https://www.npmjs.com/package/@dns-data/remote) · [Original GitHub integration Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) · [All releases](RELEASES.md).
+**Related releases:** [Windows desktop v0.1.85](windows-client/README.md) ⇄ [MCP/npm launcher 0.2.7](docs/SETUP.md) · [npm package](https://www.npmjs.com/package/@dns-data/remote) · [Original GitHub integration Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) · [All releases](RELEASES.md).
 
 
 DNS-DATA's **Windows desktop user client** has its own installation guide, version history, and download link. It is separate from the hosted Remote MCP endpoint and the `@dns-data/remote` npm launcher.
 
 | Product | Release line | Where to get it |
 | --- | --- | --- |
-| **[Windows desktop user client](windows-client/README.md)** (Windows 10/11 x64) | **v0.1.27** | [Official Windows download](https://dns-data.com/en/download/) · [Direct latest EXE](https://dns-data.com/console/api/v1/desktop-releases/download/active) |
-| Remote MCP / npm launcher | `@dns-data/remote` **0.2.4** | [npm package](https://www.npmjs.com/package/@dns-data/remote) · [MCP setup](docs/SETUP.md) |
+| **[Windows desktop user client](windows-client/README.md)** (Windows 10/11 x64) | **v0.1.85** | [Official Windows download](https://dns-data.com/en/download/) · [Direct latest EXE](https://dns-data.com/console/api/v1/desktop-releases/download/active) |
+| Remote MCP / npm launcher | `@dns-data/remote` **0.2.7** | [npm package](https://www.npmjs.com/package/@dns-data/remote) · [MCP setup](docs/SETUP.md) |
+
+**Windows MCP Services:** The desktop client includes a graphical manager for detecting and connecting local MCP-capable software (for example ComfyUI, Blender, DaVinci Resolve, OBS and Office). **Scan**, **Quick connect**, registry search and per-integration controls are described with an actual screenshot in the [Windows client guide](windows-client/README.md#mcp-services--discover-and-connect-windows-software). Discovered tool counts are not execution-test results.
 
 **[All DNS-DATA release lines](RELEASES.md)** · [GitHub Releases](https://github.com/DNSDATA/dns-data-mcp/releases). Windows app builds are hosted on the official DNS-DATA website, not in this documentation repository.
 

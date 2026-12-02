@@ -1,6 +1,6 @@
 # DNS-DATA Windows desktop user client
 
-**Standalone Windows user application** · Windows 10/11 (x64) · **v0.1.27** · Updated November 27, 2026
+**Standalone Windows user application** · Windows 10/11 (x64) · **v0.1.85** · Updated December 2, 2026
 
 [简体中文](README.zh-CN.md) · **[All DNS-DATA releases](../RELEASES.md)** · [Official Windows download page](https://dns-data.com/en/download/) · [GitHub Releases overview](https://github.com/DNSDATA/dns-data-mcp/releases)
 
@@ -14,6 +14,7 @@ Main capabilities:
 
 - **Account and device pairing:** Sign in and complete device registration and identity verification.
 - **Service controls:** Start, stop, or restart the MCP connection using the application interface.
+- **MCP Services:** Scan for supported local software, discover tool interfaces, search the registry, and manage Quick connect / Enable / Disable / Remove for integrations.
 - **AI-assisted computer access:** With appropriate authorization and device permissions, compatible AI clients can inspect system information, work with files, and execute supported commands.
 - **Optional Windows auto-start:** Turn on or off automatic startup after Windows sign-in; disabled by default.
 - **In-app updates:** Version checking, parallel HTTP range downloads, resume support, and SHA-256 verification.
@@ -21,13 +22,32 @@ Main capabilities:
 
 The Windows graphical client and the MCP/npm command-line launcher connect to the same hosted Remote MCP service, but serve different users and have separate version numbers.
 
+
+## MCP Services — discover and connect Windows software
+
+![DNS-DATA MCP Services on Windows, showing configured software integrations, transport types, and discovered MCP tools](images/mcp-services.webp)
+
+*Example from an actual Windows client. The screenshot shows 18 configured services. The number of available integrations and tools varies by computer. “MCP tools discovered (N)” means tool interfaces were discovered, **not** that all tools were individually tested or that every application is ready to run.*
+
+The **MCP Services** window centralizes the integrations that let compatible AI assistants work with locally installed applications and developer tools.
+
+- **Scan** to refresh detection of supported local software and MCP integrations. Use the **Installed locally** filter and search field to find an entry.
+- **Quick connect** to configure the selected integration. Some applications require a running local service, application-specific settings, or additional dependencies; follow the instructions shown by the client.
+- **Registry search** to explore MCP listings; **Add custom** for user-supplied integrations.
+- **Enable / Disable** and **Remove** to manage configured entries.
+- **Software / service**, **Source**, **Transport**, and **Status** columns show the integration identity, whether it is categorized as Official / Community / Reference, whether it uses `stdio` / `http`, and the number of discovered tool interfaces.
+
+The screenshot includes **ComfyUI, Blender, DaVinci Resolve Studio, OBS Studio, Chrome DevTools, Playwright, Microsoft Word/Excel/PowerPoint, Git, and database tools**, among others. A discovered entry is not a guarantee that the software is installed or that a specific operation succeeds. Run a real tool call in your AI client to verify each integration.
+
+**Suggested workflow:** Open **MCP Services** → select **Installed locally** → **Scan** → choose a software integration → **Quick connect** → confirm discovery and test a real tool in your connected AI client. This feature manages local software integrations; DNS-DATA device binding, hosted MCP access, and account entitlements remain separate.
+
 ## Download
-**Related releases:** [MCP/npm launcher 0.2.4](../docs/SETUP.md) · [npm package](https://www.npmjs.com/package/@dns-data/remote) · [Original GitHub integration Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) · [All DNS-DATA releases](../RELEASES.md). These are separate releases, not Windows EXE versions.
+**Related releases:** [MCP/npm launcher 0.2.7](../docs/SETUP.md) · [npm package](https://www.npmjs.com/package/@dns-data/remote) · [Original GitHub integration Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) · [All DNS-DATA releases](../RELEASES.md). These are separate releases, not Windows EXE versions.
 
 
 **[Download the latest active Windows EXE](https://dns-data.com/console/api/v1/desktop-releases/download/active)** · [Official checksum (SHA-256)](https://dns-data.com/console/api/v1/desktop-releases/checksum/active)
 
-The links above always follow the version **enabled** in DNS-DATA's official release manager. The version-specific [v0.1.27 download](https://dns-data.com/console/api/v1/desktop-releases/download/0.1.27) works only while that version remains enabled. Use the "active" link for a permanent current-version address.
+The links above always follow the version **enabled** in DNS-DATA's official release manager. The version-specific [v0.1.85 download](https://dns-data.com/console/api/v1/desktop-releases/download/0.1.85) works only while that version remains enabled. Use the "active" link for a permanent current-version address.
 
 ## How to use it
 
@@ -48,18 +68,19 @@ When enabled, the app launches and attempts to start the MCP service **after you
 
 The Windows app supports update detection, multithreaded HTTP range downloads, resume, SHA-256 verification, and versioned executable filenames. After the new version has launched, obsolete executables, `.previous` files, and installed download caches are removed. Device authentication still applies.
 
-**v0.1.27 EXE SHA-256:**
+**v0.1.85 EXE SHA-256:**
 
 ```text
-48e194ba34c188ebabf4bb2d56fbdab207b716c5de2b75a661f4969d10525cbb
+fb24234a9fb320b8327db5a1ddf995e5e26f1d766f4d001bb7a45dd539e13e77
 ```
 
-Check a downloaded file in PowerShell with `Get-FileHash -Algorithm SHA256 .\DNS-DATA-MCP-Windows-x64-v0.1.27.exe`. Use the version's own checksum when the active release changes.
+Check a downloaded file in PowerShell with `Get-FileHash -Algorithm SHA256 .\DNS-DATA-MCP-Windows-x64-v0.1.85.exe`. Use the version's own checksum when the active release changes.
 
 ## Windows desktop release notes
 
 | Version | Change |
 | --- | --- |
+| **v0.1.85** · 2026-12-02 | Current active Windows release. Documents the MCP Services integration manager; improves resident-Agent LAN Direct v3 transfers (TLS 1.3, single full-file stream, SHA-256 verification, no server file relay). |
 | **v0.1.27** · 2026-11-27 | Moves the startup control to a full-width independent button below Sign out; fixes clipped service-status text. |
 | v0.1.26 | Adds optional logon auto-start (off by default), retaining device authorization and maintaining the startup path after updates. |
 | v0.1.25 | Fixes TLS compatibility for update checks and parallel downloads. |
