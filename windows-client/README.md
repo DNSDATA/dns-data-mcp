@@ -27,7 +27,7 @@ The Windows graphical client and the MCP/npm command-line launcher connect to th
 
 ![DNS-DATA MCP Services on Windows, showing configured software integrations, transport types, and discovered MCP tools](images/mcp-services.webp)
 
-*Example from an actual Windows client. The screenshot shows 18 configured services. The number of available integrations and tools varies by computer. “MCP tools discovered (N)” means tool interfaces were discovered, **not** that all tools were individually tested or that every application is ready to run.*
+*Example from an actual Windows client. The screenshot shows 18 configured services. The number of available integrations and tools varies by computer. “MCP tools discovered (N)” means tool interfaces were discovered.*
 
 The **MCP Services** window centralizes the integrations that let compatible AI assistants work with locally installed applications and developer tools.
 
