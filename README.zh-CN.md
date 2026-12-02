@@ -97,6 +97,7 @@ https://mcp.dns-data.com/mcp
 - [完整中文接入教程](docs/SETUP.zh-CN.md) · [英文教程](docs/SETUP.md)
 - [实际使用案例](docs/USE-CASES.zh-CN.md) · [English examples](docs/USE-CASES.md)
 - [常见问题](docs/FAQ.zh-CN.md)
+- [Glama 已验证的远程连接器](https://glama.ai/mcp/connectors/com.dns-data.mcp/dns-data-remote) · [Glama GitHub 仓库收录页](https://glama.ai/mcp/servers/DNSDATA/dns-data-mcp)。两个收录入口指向同一个 DNS-DATA 托管 MCP 服务，并非两个独立的 MCP 服务。
 - [远程 MCP 配置](.mcp.json) · [MCP 服务元数据](server.json) · [Gemini 扩展清单](gemini-extension.json)
 - [官网](https://dns-data.com/) · [联系我们](https://dns-data.com/zh/contact/) · [GitHub 问题反馈](https://github.com/DNSDATA/dns-data-mcp/issues)
 

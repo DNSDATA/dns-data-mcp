@@ -98,6 +98,7 @@ With launcher version `0.2.4` or newer, exhausted Free quota triggers a bilingua
 - [Detailed setup](docs/SETUP.md) · [中文接入教程](docs/SETUP.zh-CN.md)
 - [Use cases](docs/USE-CASES.md) · [中文实例](docs/USE-CASES.zh-CN.md)
 - [Troubleshooting and FAQ](docs/FAQ.md)
+- [Verified Glama remote connector](https://glama.ai/mcp/connectors/com.dns-data.mcp/dns-data-remote) · [Glama GitHub repository listing](https://glama.ai/mcp/servers/DNSDATA/dns-data-mcp). Both directory entries refer to the same hosted DNS-DATA MCP endpoint.
 - [MCP server metadata](server.json) · [Remote MCP example](.mcp.json) · [Gemini extension manifest](gemini-extension.json)
 - [Official website](https://dns-data.com/) · [Contact/support](https://dns-data.com/en/contact/) · [Report a documentation issue](https://github.com/DNSDATA/dns-data-mcp/issues)
 
