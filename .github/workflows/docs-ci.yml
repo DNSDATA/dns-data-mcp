@@ -18,6 +18,6 @@ jobs:
     timeout-minutes: 8
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Validate JSON, local links, release references and screenshot
         run: python3 scripts/validate_repo.py
