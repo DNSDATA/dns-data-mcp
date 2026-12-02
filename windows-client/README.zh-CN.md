@@ -27,7 +27,7 @@ Windows 图形用户端与 MCP/npm 启动器连接同一 DNS-DATA 远程 MCP 服
 
 ![DNS-DATA Windows MCP Services 界面，展示已配置的软件、传输方式及已发现的 MCP 工具数量](images/mcp-services.webp)
 
-*真实 Windows 用户端界面示例。截图显示已配置 18 项服务，不代表每台电脑都有 18 项可用服务。“MCP tools discovered (N)”表示发现了 N 个工具接口，**不等于全部工具已经逐项执行验收或所有软件都处于可用状态**。*
+*真实 Windows 用户端界面示例。截图显示已配置 18 项服务，不代表每台电脑都有 18 项可用服务。“MCP tools discovered (N)”表示发现了 N 个工具接口。*
 
 **MCP Services** 将 Windows 本机软件和开发工具的 MCP 接入集中到一个图形窗口，不需要用户逐一手动查找每个服务的配置入口。
 
