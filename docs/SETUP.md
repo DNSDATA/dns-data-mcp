@@ -10,10 +10,10 @@
 - A compatible AI client that supports remote MCP over Streamable HTTP and OAuth
 
 ## Windows desktop user client
-**Release navigation:** [Original MCP/npm launcher 0.2.4](https://www.npmjs.com/package/@dns-data/remote) · [Original GitHub Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) ⇄ [Windows desktop client v0.1.27](../windows-client/README.md) · [All releases](../RELEASES.md).
+**Release navigation:** [MCP/npm launcher 0.2.7](https://www.npmjs.com/package/@dns-data/remote) · [Original GitHub Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) ⇄ [Windows desktop client v0.1.85](../windows-client/README.md) · [All releases](../RELEASES.md).
 
 
-For Windows 10/11 x64, you can use the standalone graphical [DNS-DATA Windows user client](../windows-client/README.md) instead of the npm launcher. It has separate version numbering, device-pairing controls, and an optional Windows logon auto-start toggle (disabled by default).
+For Windows 10/11 x64, you can use the standalone graphical [DNS-DATA Windows user client](../windows-client/README.md) instead of the npm launcher. It has separate version numbering, device-pairing controls, an optional Windows logon auto-start toggle (disabled by default), and [MCP Services](../windows-client/README.md#mcp-services--discover-and-connect-windows-software) for scanning and connecting supported local software integrations.
 
 [Windows download](https://dns-data.com/en/download/) · [All releases](../RELEASES.md)
 
@@ -29,7 +29,7 @@ For Windows 10/11 x64, you can use the standalone graphical [DNS-DATA Windows us
 3. If prompted, sign in with your existing account and complete the browser-based device pairing confirmation.
 4. Keep the launcher running to make the computer available. Closing its window takes the device offline.
 
-The `@latest` tag currently resolves to stable release `0.2.4`. When Free quota is exhausted, the running launcher provides a bilingual notification and opens the [official Android app on Google Play](https://play.google.com/store/apps/details?id=com.dnsdata.remote) for optional subscription. The monthly allowance also resets automatically.
+The `@latest` tag currently resolves to stable release `0.2.7`. When Free quota is exhausted, the running launcher provides a bilingual notification and opens the [official Android app on Google Play](https://play.google.com/store/apps/details?id=com.dnsdata.remote) for optional subscription. The monthly allowance also resets automatically.
 
 The launcher is the **device-side connector**, not the hosted MCP endpoint. No public IP address or incoming port forwarding is required for the standard workflow.
 

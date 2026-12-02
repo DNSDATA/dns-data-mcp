@@ -37,7 +37,7 @@ Windows 图形用户端与 MCP/npm 启动器连接同一 DNS-DATA 远程 MCP 服
 - **Enable / Disable（启用/停用）**、**Remove（移除）**：集中管理已经配置的集成。
 - **Software / service、Source、Transport、Status**：分别展示软件名称、官方/社区/参考来源类别、`stdio`/`http` 连接方式，以及已发现的 MCP 工具数量。
 
-截图中可见的集成包括 **ComfyUI、Blender、DaVinci Resolve Studio、OBS Studio、Chrome DevTools、Playwright、Word、Excel、PowerPoint、Git 与数据库工具** 等。列表出现某项不代表对应软件一定安装完整，也不代表全部功能已通过真实调用验证；应在实际 AI 客户端中执行工具进行验收。
+截图中可见的集成包括 **ComfyUI、Blender、DaVinci Resolve Studio、OBS Studio、Chrome DevTools、Playwright、Word、Excel、PowerPoint、Git 与数据库工具** 等。
 
 **典型流程：** 打开 **MCP Services** → 选择 **Installed locally** → 点击 **Scan** → 选择软件 → 点击 **Quick connect** → 检查工具发现状态并在 AI 客户端进行实际调用测试。此界面管理的是本机软件集成，DNS-DATA 的账号绑定、远程 MCP 服务和套餐权益仍按原有机制工作。
 

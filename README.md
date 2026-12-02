@@ -31,7 +31,7 @@ DNS-DATA's **Windows desktop user client** has its own installation guide, versi
 | **[Windows desktop user client](windows-client/README.md)** (Windows 10/11 x64) | **v0.1.85** | [Official Windows download](https://dns-data.com/en/download/) · [Direct latest EXE](https://dns-data.com/console/api/v1/desktop-releases/download/active) |
 | Remote MCP / npm launcher | `@dns-data/remote` **0.2.7** | [npm package](https://www.npmjs.com/package/@dns-data/remote) · [MCP setup](docs/SETUP.md) |
 
-**Windows MCP Services:** The desktop client includes a graphical manager for detecting and connecting local MCP-capable software (for example ComfyUI, Blender, DaVinci Resolve, OBS and Office). **Scan**, **Quick connect**, registry search and per-integration controls are described with an actual screenshot in the [Windows client guide](windows-client/README.md#mcp-services--discover-and-connect-windows-software). Discovered tool counts are not execution-test results.
+**Windows MCP Services:** The desktop client includes a graphical manager for detecting and connecting local MCP-capable software (for example ComfyUI, Blender, DaVinci Resolve, OBS and Office). **Scan**, **Quick connect**, registry search and per-integration controls are described with an actual screenshot in the [Windows client guide](windows-client/README.md#mcp-services--discover-and-connect-windows-software).
 
 **[All DNS-DATA release lines](RELEASES.md)** · [GitHub Releases](https://github.com/DNSDATA/dns-data-mcp/releases). Windows app builds are hosted on the official DNS-DATA website, not in this documentation repository.
 

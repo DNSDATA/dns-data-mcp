@@ -13,7 +13,7 @@ The Windows graphical **user client**, the `@dns-data/remote` command-line launc
 
 **Cross-linked releases:** [Windows desktop v0.1.85](windows-client/README.md) ⇄ [MCP/npm launcher v0.2.7](docs/SETUP.md) ⇄ [Original GitHub Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1). [npm package](https://www.npmjs.com/package/@dns-data/remote). Each component keeps its own release version.
 
-**Windows MCP Services:** The Windows client provides a local software integration manager with Scan, Quick connect, registry search, and integration controls. [See the illustrated Windows guide](windows-client/README.md#mcp-services--discover-and-connect-windows-software). Software/tool discovery is not the same as confirmed tool execution.
+**Windows MCP Services:** The Windows client provides a local software integration manager with Scan, Quick connect, registry search, and integration controls. [See the illustrated Windows guide](windows-client/README.md#mcp-services--discover-and-connect-windows-software).
 
 **Windows downloads follow the version enabled in the official website release manager.** This GitHub documentation repository does not host the proprietary EXE. GitHub Releases currently includes integration/documentation releases; do not use the npm or GitHub integration tag as a Windows desktop client version.
 

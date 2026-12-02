@@ -37,7 +37,7 @@ The **MCP Services** window centralizes the integrations that let compatible AI 
 - **Enable / Disable** and **Remove** to manage configured entries.
 - **Software / service**, **Source**, **Transport**, and **Status** columns show the integration identity, whether it is categorized as Official / Community / Reference, whether it uses `stdio` / `http`, and the number of discovered tool interfaces.
 
-The screenshot includes **ComfyUI, Blender, DaVinci Resolve Studio, OBS Studio, Chrome DevTools, Playwright, Microsoft Word/Excel/PowerPoint, Git, and database tools**, among others. A discovered entry is not a guarantee that the software is installed or that a specific operation succeeds. Run a real tool call in your AI client to verify each integration.
+The screenshot includes **ComfyUI, Blender, DaVinci Resolve Studio, OBS Studio, Chrome DevTools, Playwright, Microsoft Word/Excel/PowerPoint, Git, and database tools**, among others. 
 
 **Suggested workflow:** Open **MCP Services** → select **Installed locally** → **Scan** → choose a software integration → **Quick connect** → confirm discovery and test a real tool in your connected AI client. This feature manages local software integrations; DNS-DATA device binding, hosted MCP access, and account entitlements remain separate.
 

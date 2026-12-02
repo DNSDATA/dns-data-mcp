@@ -13,7 +13,7 @@ DNS-DATA 的 **Windows 图形用户端**、`@dns-data/remote` 命令行启动器
 
 **双向发布链接：** [Windows 用户端 v0.1.85](windows-client/README.zh-CN.md) ⇄ [MCP/npm 启动器 v0.2.7](docs/SETUP.zh-CN.md) ⇄ [原有 GitHub v0.2.1 Release](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1)。[npm 发布页面](https://www.npmjs.com/package/@dns-data/remote)。各组件版本号独立。
 
-**Windows MCP Services：** Windows 图形客户端提供本机软件 MCP 集成管理功能，包括扫描、快速连接、目录搜索及集成启用/停用等操作，详情见[带实际界面截图的 Windows 用户端介绍](windows-client/README.zh-CN.md#mcp-services自动发现和管理-windows-本机软件的-mcp-连接)。工具发现数量不等于逐项真实调用验收。
+**Windows MCP Services：** Windows 图形客户端提供本机软件 MCP 集成管理功能，包括扫描、快速连接、目录搜索及集成启用/停用等操作，详情见[带实际界面截图的 Windows 用户端介绍](windows-client/README.zh-CN.md#mcp-services自动发现和管理-windows-本机软件的-mcp-连接)。
 
 Windows 官网下载地址会跟随后台**当前启用版本**自动变化，EXE 由官网分发。GitHub Releases 目前包含集成文档发布记录，不能把 npm 或 GitHub 集成文档的标签当作 Windows 客户端版本。
 
