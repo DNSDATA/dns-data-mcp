@@ -1,6 +1,6 @@
 # DNS-DATA Remote — FAQ
 
-[Overview](../README.md) · [中文常见问题](FAQ.zh-CN.md) · [Setup](SETUP.md) · [Free monthly allowance](../README.md#free-monthly-allowance)
+[Overview](../README.md) · [中文常见问题](FAQ.zh-CN.md) · [Setup](SETUP.md)
 
 ## How does the Free monthly allowance work?
 
@@ -42,7 +42,7 @@ The Free tier supports **one registered device**. If you need to switch devices,
 
 ## What if the monthly quota is exhausted?
 
-With stable launcher `0.2.4` or newer, the device launcher displays a bilingual quota warning and opens the [official DNS-DATA Android app on Google Play](https://play.google.com/store/apps/details?id=com.dnsdata.remote) for optional subscription. Quota-limited tool calls pause until the next UTC calendar month's allowance is automatically restored, unless an eligible paid entitlement applies. Reaching the monthly allowance does not by itself delete your account or registered device.
+The launcher shows a quota notice. Quota-limited tool calls pause until the next UTC calendar month's allowance is automatically restored, unless an eligible paid entitlement applies. Reaching the monthly allowance does not by itself delete your account or registered device.
 
 ## Is the hosted service open source?
 
