@@ -1,70 +1,40 @@
-# DNS-DATA Remote — Setup Guide
+# DNS-DATA — Setup
 
-[中文说明](../README.zh-CN.md) | [Overview](../README.md)
+[中文](SETUP.zh-CN.md) · [Overview](../README.md) · [Official guide](https://dns-data.com/en/guide/)
 
-## Requirements
+## 1. Start the device
 
-- DNS-DATA account on https://dns-data.com/
-- A Windows x64 or macOS Apple Silicon computer you own or are authorized to access
-- Node.js 18 or newer **when using the npm launcher** (not required for the separate Windows desktop EXE)
-- A compatible AI client that supports remote MCP over Streamable HTTP and OAuth
+| Platform | Requirements |
+| --- | --- |
+| Windows 10/11 x64 | Node.js, npm, npx |
+| macOS Apple Silicon | Node.js, npm, npx |
 
-## Windows desktop user client
-**Release navigation:** [MCP/npm launcher 0.2.7](https://www.npmjs.com/package/@dns-data/remote) · [Original GitHub Release v0.2.1](https://github.com/DNSDATA/dns-data-mcp/releases/tag/v0.2.1) ⇄ [Windows desktop client v0.1.85](../windows-client/README.md) · [All releases](../RELEASES.md).
-
-
-For Windows 10/11 x64, you can use the standalone graphical [DNS-DATA Windows user client](../windows-client/README.md) instead of the npm launcher. It has separate version numbering, device-pairing controls, an optional Windows logon auto-start toggle (disabled by default), and [MCP Services](../windows-client/README.md#mcp-services--discover-and-connect-windows-software) for scanning and connecting supported local software integrations.
-
-[Windows download](https://dns-data.com/en/download/) · [All releases](../RELEASES.md)
-
-## Connect a computer using the npm launcher
-
-1. Open PowerShell (Windows) or Terminal (macOS).
-2. Run:
-
-   ```bash
-   npx -y @dns-data/remote@latest
-   ```
-
-3. If prompted, sign in with your existing account and complete the browser-based device pairing confirmation.
-4. Keep the launcher running to make the computer available. Closing its window takes the device offline.
-
-The `@latest` tag currently resolves to stable release `0.2.7`. When Free quota is exhausted, the running launcher provides a bilingual notification and opens the [official Android app on Google Play](https://play.google.com/store/apps/details?id=com.dnsdata.remote) for optional subscription. The monthly allowance also resets automatically.
-
-The launcher is the **device-side connector**, not the hosted MCP endpoint. No public IP address or incoming port forwarding is required for the standard workflow.
-
-## Connect an AI client
-
-In your AI client's remote MCP connector settings, enter:
-
-- **Name:** `DNS-DATA`
-- **URL:** `https://mcp.dns-data.com/mcp`
-- **Transport:** Streamable HTTP / HTTP, if selectable
-- **Authentication:** OAuth sign-in
-- **OAuth client registration:** Automatic/DCR, if offered
-
-When the DNS-DATA sign-in page opens, authenticate using your registered account and approve access. A client OAuth identity is separate from the user's registered device entitlement.
-
-After connecting, start with a device-list request. Confirm the target device is online before asking the AI to perform file or system operations.
-
-### Example remote MCP configuration
-
-```json
-{
-  "mcpServers": {
-    "dns-data": {
-      "type": "http",
-      "url": "https://mcp.dns-data.com/mcp"
-    }
-  }
-}
+```sh
+npx -y @dns-data/remote@latest
 ```
 
-AI applications differ in the supported connector UI and configuration syntax. Use each client's official instructions when the example is not directly accepted.
+Sign in → pair the device → open the local management link → keep the launcher running.
 
-## Safety
+## 2. Connect the AI client
 
-- Only bind computers you own or have permission to administer.
-- Protect your DNS-DATA account and approve OAuth authorization requests deliberately.
-- Disconnect the device service when remote access is no longer required.
-- Do not paste passwords, bearer tokens, private keys, or pairing codes into public issues.
+| Field | Value |
+| --- | --- |
+| Name | DNS-DATA |
+| URL | `https://mcp.dns-data.com/mcp` |
+| Transport | Streamable HTTP |
+| Authentication | OAuth 2.0 |
+
+Authorize the **same account** as the device Runtime.
+
+## 3. Verify
+
+- `list_devices`: list online devices
+- `device_system_info`: inspect a selected device
+
+## Account switching
+
+1. Sign in to the new account in the device launcher.
+2. Reauthorize the new account in the AI client's DNS-DATA connection.
+3. Check `platform_status` and `list_devices`.
+
+[Installation](https://dns-data.com/en/install/) · [Features](https://dns-data.com/en/features/) · [Telegram](https://dns-data.com/en/features/telegram/)
