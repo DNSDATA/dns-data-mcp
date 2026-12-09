@@ -1,6 +1,6 @@
 # DNS-DATA Remote｜常见问题
 
-[中文产品介绍](../README.zh-CN.md) · [接入教程](SETUP.zh-CN.md) · [免费套餐月度额度](../README.zh-CN.md#免费套餐每月调用额度) · [English FAQ](FAQ.md)
+[产品介绍](../README.zh-CN.md) · [接入教程](SETUP.zh-CN.md) · [English FAQ](FAQ.md)
 
 ## 免费套餐每月有多少调用额度？次月怎样恢复？
 
@@ -38,7 +38,7 @@
 
 ## 免费额度用完会删除账号或设备吗？
 
-不会仅因本月额度用完而自动删除账户或已绑定设备。`0.2.4` 及以上的设备启动器会显示中英文额度提醒，并打开 [DNS-DATA Android APP 的 Google Play 页面](https://play.google.com/store/apps/details?id=com.dnsdata.remote) 供用户选择订阅。未升级套餐时，受额度限制的工具调用会在当月暂停，**次月自动恢复额度**后可继续使用。
+不会仅因本月额度用完而自动删除账户或已绑定设备。启动器会显示额度提醒。未升级套餐时，受额度限制的工具调用会在当月暂停，**次月自动恢复额度**后可继续使用。
 
 ## GitHub 公开仓库是不是正式服务端的开源代码？
 
