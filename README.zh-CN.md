@@ -4,7 +4,7 @@
 
 **Remote MCP：** `https://mcp.dns-data.com/mcp`  
 **协议：** Streamable HTTP · **认证：** OAuth 2.0  
-**Windows/macOS 启动器：** `@dns-data/remote@latest` — **0.2.63**（2026-12-09）
+**Windows/macOS 启动器：** `@dns-data/remote@latest` — **0.2.93**（2026-12-19）
 
 ## 功能
 
@@ -13,9 +13,17 @@
 - 局域网设备直连文件传输
 - 本地加密统一记忆、局域网同步、跨 AI 对话上下文接续
 - 本地软件及 MCP 集成管理
+- 用户级 MCP 用量统计（统计记录保留 7 天并自动清理）
 - Telegram 账号/Bot 连接及 AI 消息操作（设备端集成）
 
 [全部功能](https://dns-data.com/zh/features/) · [Telegram MCP](https://dns-data.com/zh/features/telegram/)
+
+## 用户级 MCP Token 用量统计 — 2026-12-19
+
+- **本地统计页：** 在 `http://127.0.0.1:18761/` 查看账号级 MCP 调用次数、MCP Token 估算量以及 MCP 数据筛选效率。
+- **分类与时间范围：** 按可识别的 AI 客户端（ChatGPT、Gemini、Claude）及最近 5 小时、24 小时、7 天查看。
+- **保留期限：** 统计记录仅保留 7 天，逾期自动删除。
+- **统计口径：** MCP Token 数量根据 MCP 请求和响应数据估算，**不是** AI 平台官方计费 Token；页面不显示无法获取的 AI 模型 Token 消耗。
 
 ## MCP 工具发现升级 — 2026-12-10
 
