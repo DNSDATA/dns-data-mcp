@@ -4,7 +4,7 @@
 
 **Remote MCP:** `https://mcp.dns-data.com/mcp`  
 **Transport:** Streamable HTTP · **Authentication:** OAuth 2.0  
-**Windows/macOS launcher:** `@dns-data/remote@latest` — **0.2.63** (December 9, 2026)
+**Windows/macOS launcher:** `@dns-data/remote@latest` — **0.2.93** (December 19, 2026)
 
 ## Features
 
@@ -13,9 +13,17 @@
 - LAN direct device-to-device transfers
 - Encrypted local unified memory, LAN memory synchronization and AI conversation context continuation
 - Local software and MCP integration management
+- Per-account MCP usage analytics with 7-day automatic data retention
 - Telegram account/Bot connection and AI messaging operations (device-side integration)
 
 [Browse all features](https://dns-data.com/en/features/) · [Telegram integration](https://dns-data.com/en/features/telegram/)
+
+## Per-account MCP usage analytics — 2026-12-19
+
+- **Local dashboard:** View account-level MCP call counts, estimated MCP token usage, and MCP data-filtering efficiency at `http://127.0.0.1:18761/`.
+- **Breakdowns:** View usage by AI client (ChatGPT, Gemini, Claude where identifiable) and by time range (5 hours, 24 hours, 7 days).
+- **Retention:** Usage records are automatically deleted after 7 days.
+- **Measurement:** MCP token counts are estimates derived from MCP traffic, **not** official AI-provider billing totals. AI-model token consumption is not displayed.
 
 ## MCP tool discovery upgrade — 2026-12-10
 
