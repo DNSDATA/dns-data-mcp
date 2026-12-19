@@ -2,6 +2,13 @@
 
 [简体中文](RELEASES.zh-CN.md) · [Repository](README.md)
 
+## Per-account MCP usage analytics — 2026-12-19
+
+- Account-level MCP call counts, estimated MCP token usage, and data-filtering efficiency in the local management page (`127.0.0.1:18761`).
+- AI-client breakdown (where attributable) and 5-hour, 24-hour, 7-day views.
+- Automatic deletion of usage records after 7 days.
+- MCP token values are estimates; unavailable AI-model token counts are not shown.
+
 ## MCP tool discovery upgrade — 2026-12-10
 
 ![DNS-DATA MCP upgrade comparison](assets/dns-data-mcp-token-optimization-20261210-en.png)
@@ -14,7 +21,7 @@
 
 | Component | Current release | Link |
 | --- | --- | --- |
-| Windows x64 / macOS Apple Silicon npm launcher | **0.2.63** · 2026-12-09 | [@dns-data/remote](https://www.npmjs.com/package/@dns-data/remote) |
+| Windows x64 / macOS Apple Silicon npm launcher | **0.2.93** · 2026-12-19 | [@dns-data/remote](https://www.npmjs.com/package/@dns-data/remote) |
 | Hosted Remote MCP | Streamable HTTP + OAuth 2.0 | `https://mcp.dns-data.com/mcp` |
 | GitHub integration metadata | v0.2.1 | [GitHub Releases](https://github.com/DNSDATA/dns-data-mcp/releases) |
 
