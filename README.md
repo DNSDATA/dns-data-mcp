@@ -1,4 +1,6 @@
 # DNS-DATA Remote MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dnsdata-dns-data-mcp-e8716375/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dnsdata-dns-data-mcp-e8716375)
+
 
 [简体中文](README.zh-CN.md) · [Setup](docs/SETUP.md) · [Features](https://dns-data.com/en/features/) · [Website](https://dns-data.com/en/) · [npm](https://www.npmjs.com/package/@dns-data/remote)
 
